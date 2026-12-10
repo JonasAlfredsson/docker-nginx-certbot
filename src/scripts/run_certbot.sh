@@ -30,14 +30,14 @@ fi
 
 # Ensure that an RSA key size is set.
 if [ -z "${RSA_KEY_SIZE}" ]; then
-    debug "RSA_KEY_SIZE unset, defaulting to 2048"
-    RSA_KEY_SIZE=2048
+    debug "RSA_KEY_SIZE unset, defaulting to 3072"
+    RSA_KEY_SIZE=3072
 fi
 
 # Ensure that an elliptic curve is set.
 if [ -z "${ELLIPTIC_CURVE}" ]; then
-    debug "ELLIPTIC_CURVE unset, defaulting to 'secp256r1'"
-    ELLIPTIC_CURVE="secp256r1"
+    debug "ELLIPTIC_CURVE unset, defaulting to 'secp384r1'"
+    ELLIPTIC_CURVE="secp384r1"
 fi
 
 # Ensure that we have a directory where DNS credentials may be placed.
