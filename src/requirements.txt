@@ -1,1 +1,1 @@
-certbot==5.10.0
+certbot==5.11.0
