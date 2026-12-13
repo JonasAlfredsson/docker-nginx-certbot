@@ -1,4 +1,4 @@
-FROM nginx:1.31.10
+FROM nginx:1.31.11
 LABEL maintainer="Jonas Alfredsson <jonas.alfredsson@protonmail.com>"
 
 ENV CERTBOT_DNS_AUTHENTICATORS="\
